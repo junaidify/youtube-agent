@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI YouTube Trend Intelligence Agent</title>
+  <meta name="description"
+    content="AI-powered YouTube content production pipeline — trend discovery, research, scripting, and upload optimization for ambitious builders." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>" />
+</head>
+
+<body>
+  <div id="app">
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">🎯</span>
+          <div class="logo-text">
+            <h1>TrendAgent</h1>
+            <span class="logo-subtitle">AI Content Pipeline</span>
+          </div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#dashboard" class="nav-item active" data-section="dashboard">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="#trends" class="nav-item" data-section="trends">
+          <span class="nav-icon">🔥</span>
+          <span class="nav-label">Trend Discovery</span>
+          <span class="nav-badge">Phase 1</span>
+        </a>
+        <a href="#topic" class="nav-item" data-section="topic">
+          <span class="nav-icon">🎯</span>
+          <span class="nav-label">Topic Selection</span>
+          <span class="nav-badge">Phase 2</span>
+        </a>
+        <a href="#research" class="nav-item" data-section="research">
+          <span class="nav-icon">📑</span>
+          <span class="nav-label">Research Pack</span>
+          <span class="nav-badge">Phase 3</span>
+        </a>
+        <a href="#content" class="nav-item" data-section="content">
+          <span class="nav-icon">🎬</span>
+          <span class="nav-label">Content Scripts</span>
+          <span class="nav-badge">Phase 4</span>
+        </a>
+        <a href="#production" class="nav-item" data-section="production">
+          <span class="nav-icon">🎥</span>
+          <span class="nav-label">Production Prep</span>
+          <span class="nav-badge">Phase 5</span>
+        </a>
+        <a href="#upload" class="nav-item" data-section="upload">
+          <span class="nav-icon">🚀</span>
+          <span class="nav-label">Upload Pack</span>
+          <span class="nav-badge">Phase 6</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <!-- YouTube Auth Status -->
+        <div id="ytAuthSection" style="padding: 12px 20px; border-bottom: 1px solid rgba(255,255,255,0.06);">
+          <div id="ytAuthStatus" style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+            <span id="ytAuthDot"
+              style="width: 8px; height: 8px; border-radius: 50%; background: #e17055; flex-shrink: 0;"></span>
+            <div style="flex: 1; min-width: 0;">
+              <div id="ytAuthLabel"
+                style="font-size: 11px; font-weight: 600; color: #f0f0f5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                YouTube Not Connected</div>
+              <div id="ytAuthDetail" style="font-size: 10px; color: #6b6b80;">Click to connect</div>
+            </div>
+          </div>
+        </div>
+        <div class="pipeline-status" id="pipelineStatus">
+          <div class="status-ring">
+            <svg viewBox="0 0 36 36" class="circular-chart">
+              <path class="circle-bg"
+                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="circle" stroke-dasharray="0, 100"
+                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" id="progressCircle" />
+            </svg>
+            <span class="status-percent" id="statusPercent">0%</span>
+          </div>
+          <div class="status-text">
+            <span class="status-label">Pipeline Progress</span>
+            <span class="status-detail" id="statusDetail">Awaiting approval</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent" class="main-content">
+      <!-- Sections rendered by JS -->
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
